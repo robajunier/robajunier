@@ -1,10 +1,10 @@
-#👋 Hi, I'm Robel Gisila
+# 👋 Hi, I'm Robel Gisila
 
 ## 💻 Junior Frontend Developer | Future Software Engineer
 
 Welcome to my GitHub profile! I'm a passionate developer who loves technology, programming, and building modern web applications.
 
-# 🚀 About Me
+## 🚀 About Me
 
 - 👨‍💻 I'm learning Frontend Web Development.
 - 🌱 Currently improving my JavaScript and React skills.
@@ -14,22 +14,22 @@ Welcome to my GitHub profile! I'm a passionate developer who loves technology, p
 - 🎯 My ambition is to become a professional Software Engineer.
 - 🌍 Dreaming of building innovative technology that helps people around the world.
 
-# 🛠️ Technologies & Tools
+## 🛠️ Technologies & Tools
 
-## Frontend Development
+### Frontend Development
 
 - HTML5
 - CSS3
 - JavaScript
 - React (Learning)
 
-# Tools
+## Tools
 
 - Git
 - GitHub
 - VS Code
 
-# 📖 Currently Learning
+## 📖 Currently Learning
 
 - Advanced JavaScript
 - React.js
@@ -37,7 +37,7 @@ Welcome to my GitHub profile! I'm a passionate developer who loves technology, p
 - Git & GitHub
 - TypeScript (Future Goal)
 
-# 💻 My Projects
+## 💻 My Projects
 
 I believe the best way to become a better developer is by building real projects.
 
@@ -46,7 +46,7 @@ I believe the best way to become a better developer is by building real projects
 - ⚡ JavaScript Mini Projects
 - 🚀 More projects coming soon!
 
-# 🎯 My Goals
+## 🎯 My Goals
 
 - Become a professional Full-Stack Developer.
 - Master JavaScript and React.
@@ -55,13 +55,13 @@ I believe the best way to become a better developer is by building real projects
 - Explore Artificial Intelligence.
 - Build my own international technology company.
 
-# 📈 My Developer Journey
+## 📈 My Developer Journey
 
 I'm at the beginning of my software engineering journey. Every project, every mistake, and every lesson helps me become a better developer.
 
 Learn → Build → Improve → Repeat
 
-# 🤝 Connect With Me
+## 🤝 Connect With Me
 
 - 🐙 GitHub: "@robajunier" (https://github.com/robajunier)
 
