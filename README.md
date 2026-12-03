@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Robel Gisila
+# 👋 Hi, I'm Robel gisila
 
 ## 💻 Junior Frontend Developer | Future Software Engineer
 
