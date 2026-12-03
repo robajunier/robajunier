@@ -1,30 +1,72 @@
-# Hi, I'm Robel 👋
+#👋 Hi, I'm Robel Gisila
 
-## 💻 junior Frontend Developer | Future Software Engineer
+## 💻 Junior Frontend Developer | Future Software Engineer
 
-### I'm a passionate developer learning and building modern web applications.
+Welcome to my GitHub profile! I'm a passionate developer who loves technology, programming, and building modern web applications.
 
-- 🌱 Currently learning JavaScript and React
-- 💻 Interested in Frontend Development
-- 🚀 Learning by building real projects
-- 🎯 My goal is to become a professional Software Engineer
+# 🚀 About Me
 
-#🛠️ Technologies & Tools
+- 👨‍💻 I'm learning Frontend Web Development.
+- 🌱 Currently improving my JavaScript and React skills.
+- 💡 Interested in Web Development, AI, and Software Engineering.
+- 🛠️ I enjoy building projects and solving programming problems.
+- 📚 Always learning new technologies and improving my skills.
+- 🎯 My ambition is to become a professional Software Engineer.
+- 🌍 Dreaming of building innovative technology that helps people around the world.
+
+# 🛠️ Technologies & Tools
+
+## Frontend Development
 
 - HTML5
 - CSS3
 - JavaScript
-- Git & GitHub
 - React (Learning)
 
-#📌 Current Focus
+# Tools
 
-Improving my programming skills and building modern, responsive websites.
+- Git
+- GitHub
+- VS Code
 
-🤝 Connect With Me
+# 📖 Currently Learning
 
-#- GitHub: "My GitHub Profile" (https://github.com/robajunier)
+- Advanced JavaScript
+- React.js
+- Responsive Web Design
+- Git & GitHub
+- TypeScript (Future Goal)
+
+# 💻 My Projects
+
+I believe the best way to become a better developer is by building real projects.
+
+- 🌐 Personal Portfolio Website
+- 🎨 Responsive Web Designs
+- ⚡ JavaScript Mini Projects
+- 🚀 More projects coming soon!
+
+# 🎯 My Goals
+
+- Become a professional Full-Stack Developer.
+- Master JavaScript and React.
+- Learn TypeScript and Next.js.
+- Build professional web applications.
+- Explore Artificial Intelligence.
+- Build my own international technology company.
+
+# 📈 My Developer Journey
+
+I'm at the beginning of my software engineering journey. Every project, every mistake, and every lesson helps me become a better developer.
+
+Learn → Build → Improve → Repeat
+
+# 🤝 Connect With Me
+
+- 🐙 GitHub: "@robajunier" (https://github.com/robajunier)
 
 ---
 
-#⭐ "Consistency is the key to becoming a great developer."
+## ⭐ Thanks for visiting my profile!
+
+"Great things are built one line of code at a time."
