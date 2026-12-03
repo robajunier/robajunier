@@ -1,6 +1,6 @@
 Hi, I'm Robel 👋
 
-💻 Frontend Developer | Future Software Engineer
+💻 junior Frontend Developer | Future Software Engineer
 
 I'm a passionate developer learning and building modern web applications.
 
