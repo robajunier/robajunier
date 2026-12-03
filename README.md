@@ -1,14 +1,30 @@
-## Hi there 👋
+Hi, I'm Robel 👋
 
+💻 Frontend Developer | Future Software Engineer
 
-Here are some ideas to get you started:
+I'm a passionate developer learning and building modern web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...javascript
-- 👯 I’m looking to collaborate on ...friends
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning JavaScript and React
+- 💻 Interested in Frontend Development
+- 🚀 Learning by building real projects
+- 🎯 My goal is to become a professional Software Engineer
+
+🛠️ Technologies & Tools
+
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
+- React (Learning)
+
+📌 Current Focus
+
+Improving my programming skills and building modern, responsive websites.
+
+🤝 Connect With Me
+
+- GitHub: "My GitHub Profile" (https://github.com/robajunier)
+
+---
+
+⭐ "Consistency is the key to becoming a great developer."
