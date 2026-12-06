@@ -20,8 +20,8 @@ Welcome to my GitHub profile! I'm a passionate developer who loves technology, p
 
 - HTML5
 - CSS3
-- JavaScript
-- React (Learning)
+- JavaScript(learning)
+- React 
 
 ## Tools
 
@@ -64,6 +64,7 @@ Learn → Build → Improve → Repeat
 ## 🤝 Connect With Me
 
 - 🐙 GitHub: "@robajunier" (https://github.com/robajunier)
+- 👨‍💻 linkedin:
 
 ---
 
