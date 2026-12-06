@@ -20,7 +20,7 @@ Welcome to my GitHub profile! I'm a passionate developer who loves technology, p
 
 - HTML5
 - CSS3
-- JavaScript(learning)
+- JavaScript (learning)
 - React 
 
 ## Tools
