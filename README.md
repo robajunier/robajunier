@@ -36,6 +36,7 @@ Welcome to my GitHub profile! I'm a passionate developer who loves technology, p
 - Responsive Web Design
 - Git & GitHub
 - TypeScript (Future Goal)
+- tailwild css(future learning)
 
 ## 💻 My Projects
 
@@ -52,6 +53,7 @@ I believe the best way to become a better developer is by building real projects
 - Master JavaScript and React.
 - Learn TypeScript and Next.js.
 - Build professional web applications.
+- solve leetcode hard problem.
 - Explore Artificial Intelligence.
 - Build my own international technology company.
 
