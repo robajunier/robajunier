@@ -57,7 +57,7 @@ I believe the best way to become a better developer is by building real projects
 - Explore Artificial Intelligence.
 - Build my own international technology company.
 
-## 📈 My Developer Journey
+## 📈 My software Developer Journey
 
 I'm at the beginning of my software engineering journey. Every project, every mistake, and every lesson helps me become a better developer.
 
