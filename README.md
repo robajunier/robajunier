@@ -66,7 +66,7 @@ Learn → Build → Improve → Repeat
 ## 🤝 Connect With Me
 
 - 🐙 GitHub: "@robajunier" (https://github.com/robajunier)
-- 👨‍💻 linkedin:
+- 👨‍💻 linkedin: linkedin.com/in/robel-gisila-584041456
 
 ---
 
