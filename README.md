@@ -35,20 +35,6 @@ Welcome to my GitHub profile! I'm a passionate developer who loves technology, p
 
 
 
-## 🛠️ Technologies & Tools
-
-### Frontend Development
-
-- HTML5
-- CSS3
-- JavaScript (learning)
-- React 
-
-## Tools
-
-- Git
-- GitHub
-- VS Code
 
 ## 📖 Currently Learning
 
