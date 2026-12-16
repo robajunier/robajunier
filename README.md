@@ -1,6 +1,8 @@
 
 # 💫 About Me:
-##👋 Hi, I'm Robel gisila<br>💻 Junior Frontend Developer | Future Software Engineer<br>Welcome to my GitHub profile! I'm a passionate developer who loves technology, programming, and building modern web applications.
+##👋 Hi, I'm Robel gisila
+💻 Junior Frontend Developer | Future Software Engineer
+Welcome to my GitHub profile! I'm a passionate developer who loves technology, programming, and building modern web applications.
 
 
 ## 🌐 Socials:
