@@ -4,6 +4,15 @@
 ## 💻 Junior Frontend Developer | Future Software Engineer
 Welcome to my GitHub profile! I'm a passionate developer who loves technology, programming, and building modern web applications.
 
+- 👨‍💻 I'm learning Frontend Web Development.
+- 🌱 Currently improving my JavaScript and React skills.
+- 💡 Interested in Web Development, AI, and Software Engineering.
+- 🛠️ I enjoy building projects and solving programming problems.
+- 📚 Always learning new technologies and improving my skills.
+- 🎯 My ambition is to become a professional Software Engineer.
+- 🌍 Dreaming of building innovative technology that helps people around the world.
+
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/robel-gisila-584041456) 
@@ -25,14 +34,6 @@ Welcome to my GitHub profile! I'm a passionate developer who loves technology, p
 
 
 
-
-- 👨‍💻 I'm learning Frontend Web Development.
-- 🌱 Currently improving my JavaScript and React skills.
-- 💡 Interested in Web Development, AI, and Software Engineering.
-- 🛠️ I enjoy building projects and solving programming problems.
-- 📚 Always learning new technologies and improving my skills.
-- 🎯 My ambition is to become a professional Software Engineer.
-- 🌍 Dreaming of building innovative technology that helps people around the world.
 
 ## 🛠️ Technologies & Tools
 
