@@ -22,11 +22,9 @@ Welcome to my GitHub profile! I'm a passionate developer who loves technology, p
 
 
 
-## 💻 Junior Frontend Developer | Future Software Engineer
 
-Welcome to my GitHub profile! I'm a passionate developer who loves technology, programming, and building modern web applications.
 
-## 🚀 About Me
+
 
 - 👨‍💻 I'm learning Frontend Web Development.
 - 🌱 Currently improving my JavaScript and React skills.
