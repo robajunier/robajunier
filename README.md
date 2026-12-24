@@ -67,12 +67,13 @@ I believe the best way to become a better developer is by building real projects
 
 I'm at the beginning of my software engineering journey. Every project, every mistake, and every lesson helps me become a better developer.
 
-Learn → Build → Improve → Repeat
+Learn → Build  → Repeat → improve
 
 ## 🤝 Connect With Me
 
 - 🐙 GitHub: "@robajunier" (https://github.com/robajunier)
 - 👨‍💻 linkedin: "robel gisila"(https://www.linkedin.com/in/robel-gisila-584041456)
+- ✉️ Email: "robelgisila78@gmail.com"
 
 ---
 
