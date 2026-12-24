@@ -6,7 +6,6 @@ Welcome to my GitHub profile! I'm a passionate developer who loves technology, p
 
 - 👨‍💻 I'm learning Frontend Web Development.
 - 🌱 Currently improving my JavaScript and React skills.
-- 💡 Interested in Web Development, AI, and Software Engineering.
 - 🛠️ I enjoy building projects and solving programming problems.
 - 📚 Always learning new technologies and improving my skills.
 - 🎯 My ambition is to become a professional Software Engineer.
