@@ -9,6 +9,9 @@ Welcome to my GitHub profile! I'm a passionate developer who loves technology, p
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00C7FF&center=true&vCenter=true&width=600&lines=Software+Engineer+in+Progress;Front-end+Developer;Learning+AI+%26+Software+Engineering;Building+the+Future+with+Code" />
 </p>
+
+
+
 - 👨‍💻 I'm learning Frontend Web Development.
 - 🌱 Currently improving my JavaScript and React skills.
 - 🛠️ I enjoy building projects and solving programming problems.
