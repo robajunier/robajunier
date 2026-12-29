@@ -34,6 +34,9 @@ Welcome to my GitHub profile! I'm a passionate developer who loves technology, p
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nextjs,typescript,tailwind," />
+
+
+  
 </p>📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=programming&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=programming&theme=dark&hide_border=false)<br/>
