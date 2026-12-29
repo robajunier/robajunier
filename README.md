@@ -28,13 +28,13 @@ Welcome to my GitHub profile! I'm a passionate developer who loves technology, p
 <h2 align="center">💻 Programming Languages & Tools</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,express,mongodb,postgres,git,github,vscode&perline=7" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,git,github,vscode" />
 </p>
 
-<h3 align="center">Currently Learning</h3>
+<h3 align="center">future Learning</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,python,typescript,aws,docker&perline=5" />
+  <img src="https://skillicons.dev/icons?i=nextjs,,typescript,tailwind," />
 </p>📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=programming&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=programming&theme=dark&hide_border=false)<br/>
